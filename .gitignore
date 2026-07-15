@@ -1,0 +1,16 @@
+# Deny by default: this checkout contains external datasets and generated artifacts.
+*
+
+# Public source and documentation allowlist.
+!.gitignore
+!README.md
+!SECURITY.md
+!THIRD_PARTY_NOTICES.md
+!requirements.txt
+!satellite_nerf_pnp_loop.py
+!satellite_nerf_pose_pipeline_report.md
+
+# Sanitized numerical result only.
+!results/
+results/*
+!results/pnp_result.json
