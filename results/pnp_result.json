@@ -1,0 +1,14 @@
+{
+  "source": "colmap_tracks",
+  "image_name": "r_0154.png",
+  "success": true,
+  "num_points": 147,
+  "num_inliers": 146,
+  "mean_reprojection_error_px": 0.9650411605834961,
+  "median_reprojection_error_px": 0.7986440062522888,
+  "rotation_error_deg": 0.007564865529424079,
+  "translation_error": 0.00048150420925734594,
+  "fallback_used": false,
+  "colmap_error": null,
+  "dataset_artifacts_included": false
+}
