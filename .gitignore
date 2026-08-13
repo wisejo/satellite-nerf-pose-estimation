@@ -10,6 +10,25 @@
 !satellite_nerf_pnp_loop.py
 !satellite_nerf_pose_pipeline_report.md
 
+# Sanitized, aggregate-only spacecraft reconstruction benchmark.
+!experiments/
+experiments/*
+!experiments/spacecraft-reconstruction-benchmark/
+!experiments/spacecraft-reconstruction-benchmark/README.md
+!experiments/spacecraft-reconstruction-benchmark/MODEL_EXPERIMENTS_KO.md
+!experiments/spacecraft-reconstruction-benchmark/REPRODUCIBILITY.md
+!experiments/spacecraft-reconstruction-benchmark/PRIVACY.md
+!experiments/spacecraft-reconstruction-benchmark/THIRD_PARTY_METHODS.md
+!experiments/spacecraft-reconstruction-benchmark/results/
+experiments/spacecraft-reconstruction-benchmark/results/*
+!experiments/spacecraft-reconstruction-benchmark/results/method_summary.csv
+!experiments/spacecraft-reconstruction-benchmark/results/lighting_macros.csv
+!experiments/spacecraft-reconstruction-benchmark/results/outcomes.csv
+!experiments/spacecraft-reconstruction-benchmark/results/black_baseline_by_lighting.csv
+!experiments/spacecraft-reconstruction-benchmark/scripts/
+experiments/spacecraft-reconstruction-benchmark/scripts/*
+!experiments/spacecraft-reconstruction-benchmark/scripts/validate_public_bundle.py
+
 # Sanitized numerical result only.
 !results/
 results/*

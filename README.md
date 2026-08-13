@@ -2,6 +2,10 @@
 
 Satellite multi-view images are converted into a COLMAP sparse map, 2D-3D tracks, and an OpenCV PnP/RANSAC pose estimate. This repository publishes the reproducible geometry pipeline and a sanitized numerical result from the MVP experiment.
 
+## Additional experiments
+
+- [Spacecraft reconstruction benchmark](experiments/spacecraft-reconstruction-benchmark/README.md): sanitized aggregate results for Instant-NGP, original 3DGS, 2DGS, Gaussian Opacity Fields, and a mask-assisted NVDiffRec variant under four controlled lighting proxies. Raw data, rendered images, model files, local paths, logs, and environment fingerprints are intentionally excluded.
+
 ## Published scope
 
 Included:
